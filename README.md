@@ -23,6 +23,11 @@ pip install yfinance pandas plotly
 python stock_dashboard.py
 ```
 
+## Screenshots
+
+### Price Analysis with Moving Averages
+![Price Chart](price_chart.png)
+
 
 
 ---
